@@ -20,6 +20,15 @@
 
 `"` - String literals; push the ASCII value of every character after the quote until another quote is met.
 
+`>` - Create another stack to the right of the current stack, or move to an existing one.
+
+`<` - Create another stack to the left of the current stack, or move to an existing one.
+
+## Literals
+
+`"` - String literals; push the ASCII value of every character after the quote to the stack until another quote is met.
+`0-9` - Digit literals; push the digit to the stack.
+
 ## Operators
 
 `+`, `-`, `*`, `/`, `%` - Pop X and Y off the stack, then push Y *operator* X.
