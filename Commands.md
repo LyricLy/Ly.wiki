@@ -1,6 +1,6 @@
 ## I/O
 
-`i` - Take in a byte of input as its ASCII value and push it to the stack.
+`i` - Take in a byte of input as its ASCII value and push it to the stack. If there is no more input to take in, push 0.
 
 `n` - Take in a space-separated portion of input as a raw number and push it to the stack.
 
@@ -26,9 +26,9 @@
 
 ## Loops
 
-`[` - If the top of the stack is 0, skip the execution pointer to the corresponding `]`. Otherwise, do nothing.
+`[` - If the top of the stack is 0 or the stack is empty, skip the execution pointer to the corresponding `]`. Otherwise, do nothing.
 
-`]` - If the top of the stack is not 0, move the execution pointer back to the corresponding `[`. Otherwise, do nothing.
+`]` - If the top of the stack is not 0 and the stack is not empty, move the execution pointer back to the corresponding `[`. Otherwise, do nothing.
 
 ## Backup cell
 
