@@ -1,3 +1,5 @@
+In these explanations, `stack` refers to the current stack pointed to by the stack pointer.
+
 ## I/O
 
 `i` - Take in a byte of input as its ASCII value and push it to the stack. If there is no more input to take in, push 0.
