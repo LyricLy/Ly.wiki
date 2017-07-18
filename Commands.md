@@ -1,4 +1,4 @@
-In these explanations, `stack` refers to the current stack pointed to by the stack pointer.
+In these explanations, "the stack" refers to the current stack pointed to by the stack pointer.
 
 ## I/O
 
