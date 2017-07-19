@@ -36,11 +36,15 @@ In these explanations, "the stack" refers to the current stack pointed to by the
 
 `+`, `-`, `*`, `/`, `%` - Pop X and Y off the stack, then push Y *operator* X.
 
+`?` - Pop X and Y off the stack, the push a random integer between Y and X.
+
 ## Loops
 
 `[` - If the top of the stack is 0 or the stack is empty, skip the execution pointer to the corresponding `]`. Otherwise, do nothing.
 
 `]` - If the top of the stack is not 0 and the stack is not empty, move the execution pointer back to the corresponding `[`. Otherwise, do nothing.
+
+`$` - Break out of the current loop and move the instruction pointer to the character immediately after the loop.
 
 ## Backup cell
 
