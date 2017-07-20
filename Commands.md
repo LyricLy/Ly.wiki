@@ -44,7 +44,7 @@ In these explanations, "the stack" refers to the current stack pointed to by the
 
 `]` - If the top of the stack is not 0 and the stack is not empty, move the execution pointer back to the corresponding `[`. Otherwise, do nothing.
 
-`$` - Break out of the current loop and move the instruction pointer to the character immediately after the loop.
+`$` - Pop a number from the stack and break out of that many layers of loops. Breaking out of a loop will place the execution pointer immediately after the end of the loop.
 
 ## Backup cell
 
