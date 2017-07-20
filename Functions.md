@@ -16,7 +16,7 @@ An example function looks like this:
 ```
 p{ns::[1-s%![l%!u;]p:l]}
 ```
-This is a simple prime number checker program wrapped up in a function named `p` that takes a single number as a parameter and pushes either 0 or 1 to the stack depending on if the number passed was a prime or not.
+This is a simple prime number checker program wrapped up in a function named `p` that takes a single number as a parameter and pushes either `0` or `1` to the stack depending on if the number passed was a prime or not.
 
 ## Calling functions
 Calling functions is just as simple as creating them. In fact, the syntax is the same!
