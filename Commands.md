@@ -38,6 +38,8 @@ In these explanations, "the stack" refers to the current stack pointed to by the
 
 `?` - Pop X and Y off the stack, the push a random integer between Y and X.
 
+`=` - Pop a number from the stack, then push 1 if the top value on the stack is equal to that number, and 0 otherwise.
+
 ## Loops
 
 `[` - If the top of the stack is 0 or the stack is empty, skip the execution pointer to the corresponding `]`. Otherwise, do nothing.
