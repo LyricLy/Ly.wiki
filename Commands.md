@@ -26,11 +26,13 @@ In these explanations, "the stack" refers to the current stack pointed to by the
 
 `<` - Create another stack to the left of the current stack, or move to an existing one.
 
+`y` - Push the length of the stack to the stack.
+
 ## Literals
 
 `"` - String literals; push the ASCII value of every character after the quote to the stack until another quote is met.
 
-`0-9` - Digit literals; push the digit to the stack.
+`0-9` - Digit literals; push the digit to the stack. Multi-digit numbers can be pushed if they are surrounded with parentheses.
 
 ## Operators
 
