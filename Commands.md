@@ -59,3 +59,22 @@ In these explanations, "the stack" refers to the current stack pointed to by the
 ## Misc
 
 `;` - End execution. This instruction is only required to end execution early; it is not required to add it at the end of every program.
+
+## Modified commands
+Commands can be modified by placing a `&` symbol before them to make the instruction affect the entire stack instead of only the top value. This is the list of modifiable commands.
+
+`&i` - Write the entire input to the stack, in the *correct* order. (thus, a cat program would look like `&i&o` and not `&ir&o`
+
+`&n` - Write the entire input to the stack as numbers, in the correct order. Numbers are space-separated. (thus, an input of `23 53 54` would push `[54, 53, 23]` to the stack, from left to right)
+
+`&o` - Pop the entire stack, and print it in the correct order.
+
+`&u` - Pop the entire stack, and print it, as numbers, in the correct order.
+
+`&p` - Pop the entire stack.
+
+`&:` - Duplicate the entire stack on top of itself.
+
+`&s` - Back up the whole stack to the backup cell. The stack will not be popped in this process.
+
+`l` - The command to load in a backed up stack is the same as loading in a single value.
