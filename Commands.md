@@ -38,11 +38,9 @@ In these explanations, "the stack" refers to the current stack pointed to by the
 
 `+`, `-`, `*`, `/`, `%` - Pop X and Y off the stack, then push Y *operator* X.
 
-`?` - Pop X and Y off the stack, the push a random integer between Y and X.
+`?` - Pop X and Y off the stack, then push a random integer between Y and X.
 
-`=` - Pop a number from the stack, then push 1 if the top value on the stack is equal to that number, and 0 otherwise.
-
-`G`, `L` - Pop X and Y off the stack, then push 1 if Y *operator* X and 0 otherwise.
+`=`, `G`, `L` - Equals, greater than and less than, respectively. Pop a number off the stack, and push 1 if the top value on the stack ''operator'' that number and 0 otherwise.
 
 `c` - Pop a number from the stack, and push the number of digits in that number.
 
