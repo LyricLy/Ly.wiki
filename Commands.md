@@ -42,6 +42,12 @@ In these explanations, "the stack" refers to the current stack pointed to by the
 
 `=` - Pop a number from the stack, then push 1 if the top value on the stack is equal to that number, and 0 otherwise.
 
+`G`, `L` - Pop X and Y off the stack, then push 1 if Y *operator* X and 0 otherwise.
+
+`c` - Pop a number from the stack, and push the number of digits in that number.
+
+`S` - Pop a number from the stack, and push each of its digits individually.
+
 ## Loops
 
 `[` - If the top of the stack is 0 or the stack is empty, skip the execution pointer to the corresponding `]`. Otherwise, do nothing.
@@ -62,6 +68,8 @@ In these explanations, "the stack" refers to the current stack pointed to by the
 
 ## Modified commands
 Commands can be modified by placing a `&` symbol before them to make the instruction affect the entire stack instead of only the top value. This is the list of modifiable commands.
+
+`&+` - Push the sum of the stack. The stack will not be popped in this process.
 
 `&i` - Write the entire input to the stack, in the *correct* order. (thus, a cat program would look like `&i&o` and not `&ir&o`
 
