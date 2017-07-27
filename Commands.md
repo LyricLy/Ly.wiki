@@ -46,6 +46,8 @@ In these explanations, "the stack" refers to the current stack pointed to by the
 
 `S` - Pop a number from the stack, and push each of its digits individually.
 
+`J` - Pop the stack, and join it into a single number.
+
 ## Loops
 
 `[` - If the top of the stack is 0 or the stack is empty, skip the execution pointer to the corresponding `]`. Otherwise, do nothing.
