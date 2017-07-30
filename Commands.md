@@ -28,6 +28,8 @@ In these explanations, "the stack" refers to the current stack pointed to by the
 
 `y` - Push the length of the stack to the stack.
 
+`a` - Sort the stack from lowest to highest.
+
 ## Literals
 
 `"` - String literals; push the ASCII value of every character after the quote to the stack until another quote is met.
