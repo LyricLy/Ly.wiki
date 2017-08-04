@@ -79,7 +79,7 @@ Commands can be modified by placing a `&` symbol before them to make the instruc
 
 `&o` - Pop the entire stack, and print it in the correct order.
 
-`&u` - Pop the entire stack, and print it, as numbers, in the correct order.
+`&u` - Pop the entire stack, and print it, as space-separated numbers, in the correct order.
 
 `&p` - Pop the entire stack.
 
