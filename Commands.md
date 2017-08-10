@@ -20,6 +20,8 @@ In these explanations, "the stack" refers to the current stack pointed to by the
 
 `!` - Pop a number from the stack. If it is 0, push 1. Otherwise, push 0.
 
+`N` - Pop a number from the stack and reverse its sign, e.g. `6` becomes `-6` and vice-versa.
+
 `p` - Pop a number from the stack.
 
 `>` - Create another stack to the right of the current stack, or move to an existing one.
