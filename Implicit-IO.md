@@ -4,9 +4,10 @@ If you don't want to use this feature, that's fine. You don't have to. It's tota
 
 # Implicit input
 
-Implicit input will occur whenever an instruction attempts to pop from the stack when it is empty.
-Instead of raising an error, the interpreter will read a *number* (character I/O is not supported implicitly) from STDIN and push it to the stack.
-This is slightly different from the `n` instruction in that it reads the input *backwards* for convenience. For example, an input of `43 54` will return `[43, 54]` and not `[54, 43]`. Implicit input is never pushed to the stack; it is delivered straight to instructions that attempt to pop from the stack.
+Implicit input will occur whenever an instruction attempts to pop from the stack when it is empty.  
+Instead of raising an error, the interpreter will read a *number* (character I/O is not supported implicitly) from STDIN and push it to the stack.  
+This is slightly different from the `n` instruction in that it reads the input *backwards* for convenience. For example, an input of `43 54` will return `[43, 54]` and not `[54, 43]`.  
+Implicit input is never pushed to the stack; it is delivered straight to instructions that attempt to pop from the stack.
 
 If an invalid input is passed implicitly, an `EmptyStackError` is raised.
 
