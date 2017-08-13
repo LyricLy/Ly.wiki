@@ -32,6 +32,8 @@ In these explanations, "the stack" refers to the current stack pointed to by the
 
 `a` - Sort the stack from lowest to highest.
 
+`I` - Pop a value off the stack, find the value on the stack with that index (Ly uses 0-indexing), and push it to the stack. If the index is out of range, an error is raised. e.g. `[1, 2, 6, 4, 2]` becomes `[1, 2, 6, 4, 6]`. 
+
 ## Literals
 
 `"` - String literals; push the ASCII value of every character after the quote to the stack until another quote is met.
