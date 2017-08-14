@@ -2,9 +2,9 @@ In these explanations, "the stack" refers to the current stack pointed to by the
 
 ## I/O
 
-`i` - Take in a byte of input as its ASCII value and push it to the stack. If there is no more input to take in, push 0.
+`i` - Take in a line of input and push it, character by character, to the stack in the form of ASCII code points.
 
-`n` - Take in a space-separated portion of input as a raw number and push it to the stack.
+`n` - Take in a line of input as a raw number and push it to the stack.
 
 `o` - Pop one number from the stack, turn it into the character with that ASCII value, and print it.
 
@@ -76,8 +76,6 @@ In these explanations, "the stack" refers to the current stack pointed to by the
 Commands can be modified by placing a `&` symbol before them to make the instruction affect the entire stack instead of only the top value. This is the list of modifiable commands.
 
 `&+` - Push the sum of the stack. The stack will not be popped in this process.
-
-`&i` - Write the entire input to the stack, in the *correct* order. (thus, a cat program would look like `&i&o` and not `&ir&o`
 
 `&n` - Write the entire input to the stack as numbers, in the correct order. Numbers are space-separated. (thus, an input of `23 53 54` would push `[54, 53, 23]` to the stack, from left to right)
 
