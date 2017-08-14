@@ -10,6 +10,8 @@ This is slightly different from the `n` instruction in that it reads the input *
 If there is no more input to take implicitly, `0`will be used instead.  
 Implicit input is never pushed to the stack; it is delivered straight to instructions that attempt to pop from the stack.
 
+In addition to normal implicit input, instructions that perform an action on the entire stack will implicitly dump STDIN (take lines of input until EOF/empty line) onto the stack. 
+
 If an invalid input is passed implicitly, an `EmptyStackError` is raised.
 
 # Implicit output
