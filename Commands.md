@@ -54,6 +54,8 @@ In these explanations, "the stack" refers to the current stack pointed to by the
 
 `J` - Pop the stack, and join it into a single number.
 
+`R` - Pop X from the stack, and push a range of values from 0 to X-1 to the stack.
+
 ## Loops
 
 `[` - If the top of the stack is 0 or the stack is empty, skip the execution pointer to the corresponding `]`. Otherwise, do nothing.
