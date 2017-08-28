@@ -27,7 +27,7 @@ Calling functions is just as simple as creating them:
 ```
 where `<name>` again is the name of the function.
 
-The function is run like a normal program, with three differences:
+The function is run like a normal program, with two differences:
 
 * Whenever the function outputs, it is pushed to the stack of the parent program
 * Whenever the function takes input, it is popped from the stack of the parent program
