@@ -31,7 +31,6 @@ The function is run like a normal program, with three differences:
 
 * Whenever the function outputs, it is pushed to the stack of the parent program
 * Whenever the function takes input, it is popped from the stack of the parent program
-* Implicit output occurs on the top value of the stack, as opposed to the whole stack
 
 Here is an example call of the prime number function:
 ```
