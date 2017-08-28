@@ -38,6 +38,8 @@ In these explanations, "the stack" refers to the current stack pointed to by the
 
 `"` - String literals; push the ASCII value of every character after the quote to the stack until another quote is met.
 
+`'` - Character literals; push the next character to the stack.
+
 `0-9` - Digit literals; push the digit to the stack. Multi-digit numbers can be pushed if they are surrounded with parentheses.
 
 ## Operators
