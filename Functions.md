@@ -27,10 +27,11 @@ Calling functions is just as simple as creating them:
 ```
 where `<name>` again is the name of the function.
 
-The function is run like a normal program, with two differences:
+The function is run like a normal program, with three differences:
 
 * Whenever the function outputs, it is pushed to the stack of the parent program
 * Whenever the function takes input, it is popped from the stack of the parent program
+* There is no implicit input. When the parent stack is empty, taking input inside the function will yield 0.
 
 Here is an example call of the prime number function:
 ```
