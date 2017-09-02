@@ -34,6 +34,8 @@ In these explanations, "the stack" refers to the current stack pointed to by the
 
 `I` - Pop a value off the stack, find the value on the stack with that index (Ly uses 0-indexing), and push it to the stack. If the index is out of range, an error is raised. e.g. `[1, 2, 6, 4, 2]` becomes `[1, 2, 6, 4, 6]`. 
 
+`~` - Pop a value off the stack. If that value can be found among the remaining stack values, push 1. Otherwise, push 0.
+
 ## Literals
 
 `"` - String literals; push the ASCII value of every character after the quote to the stack until another quote is met.
@@ -56,7 +58,11 @@ In these explanations, "the stack" refers to the current stack pointed to by the
 
 `J` - Pop the stack, and join it into a single number.
 
-`R` - Pop X from the stack, and push a range of values from 0 to X-1 to the stack.
+`R` - Pop X and Y from the stack, and push an inclusive range of values from Y to X to the stack.
+
+`\`` - Pop a value from the stack, and push that value plus one.
+
+`,` - Pop a value from the stack, and push that value minus one.
 
 ## Loops
 
