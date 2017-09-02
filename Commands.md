@@ -60,7 +60,7 @@ In these explanations, "the stack" refers to the current stack pointed to by the
 
 `R` - Pop X and Y from the stack, and push an inclusive range of values from Y to X to the stack.
 
-` ` ` - Pop a value from the stack, and push that value plus one.
+(backtick character) - Pop a value from the stack, and push that value plus one.
 
 `,` - Pop a value from the stack, and push that value minus one.
 
